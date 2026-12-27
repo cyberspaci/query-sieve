@@ -1,0 +1,5 @@
+# Synthetic examples; no real user URLs.
+# Remove the named tracking key without changing unrelated query fields:
+python3 query_sieve.py --remove utm_source --remove ref 'https://store.example/items/42?color=blue&utm_source=mail&ref=weekly#reviews'
+# Output:
+# https://store.example/items/42?color=blue#reviews
